@@ -1,5 +1,9 @@
 # FairBudget 💰
 
+<p align="center">
+  <img src="public/banner.png" alt="FairBudget Banner" width="100%">
+</p>
+
 ### Transparent Money Management for Organizations
 
 **FairBudget** is a mobile-first web platform for organization money management, built for small to medium organizations in Indonesia — student organizations (BEM, HIMA, UKM), small NGOs, communities, and small businesses. Every user account is independent and can create or join multiple organizations, and each organization manages its own cash, budgets, and transactions in isolation.
