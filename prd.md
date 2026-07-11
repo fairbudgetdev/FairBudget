@@ -599,7 +599,7 @@ The technology architecture chosen to build this platform quickly, modern, and w
 - **Validation:** **Zod** — Runtime validation; schemas also feed the OpenAPI spec consumed by the frontend.
 - **Auth:** **Better Auth** — Email + password registration/login **plus Google OAuth (social sign-in)**; JWT tokens (access + refresh), Argon2id hashing for password accounts. Google accounts skip passwords entirely (`password_hash` stays `null`, email pre-verified).
 - **Notifications:** **Telegram Bot API** — Approval nudges via `sendMessage` (fire-and-forget, no queue): message + inline [Lihat & Setujui] button deep-linking to the approval page. Account linking via `t.me/<bot>?start=<token>`, handled by `POST /webhooks/telegram` (secret-token verified). Free, no rate concerns at this scale, no domain verification.
-- **Email:** **Resend** — Password reset only (invites go via WhatsApp links, approval nudges via Telegram); requires a verified domain (SPF/DKIM/DMARC).
+- **Email:** **Resend** — Password reset only; requires a verified domain (SPF/DKIM/DMARC).
 - **File Upload:** **Vercel Blob** — Receipt image storage.
 - **Logging:** **Pino** (+ `hono-pino`) — Structured JSON logs per request (method, path, status, latency, userId/orgId); pretty-print in dev, streamed to Axiom in production.
 - **Monitoring:** **Sentry** (error tracking) + **Axiom** (Pino log sink).
